@@ -69,7 +69,7 @@
             <h2>3. Where your data is stored</h2>
             <ul>
                 <li><strong>On your device.</strong> App data is stored locally on your device.</li>
-                <li><strong>In your iCloud.</strong> If you are signed in to iCloud and Sync with iCloud is on in Profile, your habits, logs, goals, training plans, strength sessions, dinners, and pantry sync between your own devices through your private iCloud database (CloudKit), in encrypted fields. This data is held under your Apple Account and is not accessible to us. Anything that comes from Apple Health stays out of iCloud. Each device reads it from Apple Health itself.</li>
+                <li><strong>In your iCloud.</strong> If you are signed in to iCloud and Sync with iCloud is on in Profile, your habits, logs, goals, training plans, strength sessions, dinners, and pantry sync between your own devices through your private iCloud database (CloudKit), in encrypted fields. This data is held under your Apple Account and is not accessible to us. Anything that comes from Apple Health stays out of iCloud sync. Each device reads it from Apple Health itself.</li>
                 <li><strong>On this device only.</strong> Coach conversations and coach memory are stored only on the device where you created them and are not synced.</li>
                 <li><strong>Widgets and notifications.</strong> A small summary of your day is shared between the App, its widgets, and its Apple Watch app on your own devices so they can show your progress.</li>
                 <li><strong>Shared social data.</strong> If you use friend features, the limited data listed in Section 6 is stored in Apple's CloudKit public database so the friends you connect with can see it.</li>
@@ -91,13 +91,13 @@
             </ul>
 
             <h2>6. Friends and competitions</h2>
-            <p>Social features are optional and require iCloud. When you use them, the following is stored in Apple's CloudKit public database:</p>
+            <p>Social features are optional and require iCloud. When you use them, the following is stored in Apple's CloudKit public database. Other Trabit users can read that database, which is why your progress is end-to-end encrypted:</p>
             <ul>
                 <li>Your display name and profile photo (if you set them), your share code, and your devices' public encryption keys.</li>
                 <li>For goals and competitions you choose to share, the progress, streaks, and completion status are end-to-end encrypted, so only the friends you share with can read them.</li>
-                <li>Competition invites, friend requests, cheers, and badge news (if you turn it on) carry your display name and the habit's name so they can be delivered.</li>
+                <li>Competition invites, friend requests, cheers, and badge news (if you turn it on) carry your display name, your share code, and the habit's name so they can be delivered. Friend requests also show which accounts are connected.</li>
             </ul>
-            <p>You choose what to share, one goal at a time, and you can stop sharing at any time. Your friend list is kept on your device. Raw logs, coach conversations, and meal photos are never shared. Apple Health numbers are shared only as described in Section 5.</p>
+            <p>You choose what to share, one goal at a time, and you can stop sharing at any time. Your friend list is kept on your device. The requests that connected you can stay in the public database until you remove that friend or delete your Friends profile. Raw logs, coach conversations, and meal photos are never shared. Apple Health numbers are shared only as described in Section 5.</p>
 
             <h2>7. Photos and the share extension</h2>
             <p>Photos you capture for meal, receipt, or fridge scanning are processed on your device, unless you turn on sending meal and fridge photos to an AI model you connected (Section 4). Photos are re-encoded first, so no location or other metadata goes with them. Photos or text you send to Trabit from the iOS share sheet are saved in your own App data for you to review. We do not receive them.</p>
