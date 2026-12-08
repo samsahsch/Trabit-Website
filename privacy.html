@@ -43,7 +43,7 @@
     <main id="main" class="page">
         <div class="container narrow">
             <h1>Privacy Policy</h1>
-            <p class="meta"><strong>Effective date:</strong> September 25, 2026</p>
+            <p class="meta"><strong>Effective date:</strong> December 8, 2026</p>
 
             <p>This Privacy Policy explains how Trabit ("Trabit", "we", "our", or "us") handles information when you use the Trabit app for iPhone, iPad, and Apple Watch (the "App") and the website trabit.app (the "Website"). By using the App or the Website, you acknowledge this Policy.</p>
             <p>In short: we do not operate servers that store your personal or health data, we do not sell data, and we do not use your data for advertising.</p>
@@ -55,65 +55,68 @@
             <p>Depending on the features you use, the App handles:</p>
             <ul>
                 <li><strong>Habit and activity data:</strong> habits, logs, goals, streaks, training plans, and notes you enter.</li>
-                <li><strong>Health and fitness data:</strong> data you allow the App to read from Apple Health: steps, walking and running distance, cycling distance, swimming distance, workouts, active energy, exercise minutes, stand minutes, flights climbed, sleep, heart rate, resting heart rate, walking heart rate average, heart rate variability, respiratory rate, blood oxygen, VO₂ max, and dietary energy, protein, and carbohydrates.</li>
+                <li><strong>Health and fitness data:</strong> data you allow the App to read from Apple Health: steps, walking and running distance, cycling distance, swimming distance, workouts, active energy, exercise minutes, stand minutes, flights climbed, weight, sleep, heart rate, resting heart rate, heart rate variability, respiratory rate, blood oxygen, VO₂ max, sleeping wrist temperature, date of birth, and biological sex, plus menstrual flow if you turn on cycle awareness.</li>
                 <li><strong>Food data:</strong> meals, protein and calorie estimates, scanned food barcodes, pantry items, and dinner suggestions.</li>
-                <li><strong>Photos you choose:</strong> photos of meals, receipts, or your fridge or cupboard that you capture or share with the App.</li>
+                <li><strong>Photos you choose:</strong> photos of meals, receipts, or your fridge or cupboard that you capture or share with the App, and a profile photo, if you set one for Friends.</li>
                 <li><strong>Coach data:</strong> messages you send to the coach, its replies, your training plans, and what the coach remembers about your preferences.</li>
                 <li><strong>Social data (optional):</strong> your display name, share code, friend connections, and goals or competitions you choose to share.</li>
                 <li><strong>Approximate location (optional):</strong> if you turn on weather awareness, a rough location (to about a kilometre) is used to look up the forecast.</li>
-                <li><strong>Calendar load (optional):</strong> if you turn on calendar awareness, the App reads how many hours are booked on each day. It never reads event titles, attendees, notes, or places.</li>
+                <li><strong>Calendar load (optional):</strong> if you turn on calendar awareness, the App reads how many hours are booked on each day. It never reads event titles, notes, or places, and checks attendees only to skip events you declined.</li>
+                <li><strong>Feedback (optional):</strong> Send Feedback opens an email to <a href="mailto:support@trabit.app">support@trabit.app</a> with your message, the optional reply address, the App version, and your device model and iOS version. We use it only to answer you and fix problems.</li>
             </ul>
-            <p>The App does not ask for your name, email address, phone number, contacts, or payment details, and it never uses your location except for the optional weather lookup described in Section 9.</p>
+            <p>The App asks for a name and photo only if you set up Friends, and for a reply email only if you add one to feedback. It never asks for your phone number, contacts, or payment details, and it never uses your location except for the optional weather lookup described in Section 9.</p>
 
             <h2>3. Where your data is stored</h2>
             <ul>
                 <li><strong>On your device.</strong> App data is stored locally on your device.</li>
-                <li><strong>In your iCloud.</strong> If you are signed in to iCloud, your habits, logs, and goals sync between your own devices through your private iCloud database, provided by Apple (CloudKit). This data is held under your Apple Account and is not accessible to us.</li>
-                <li><strong>On this device only.</strong> Coach conversations, coach memory, training plans, and your pantry are stored only on the device where you created them and are not synced.</li>
+                <li><strong>In your iCloud.</strong> If you are signed in to iCloud and Sync with iCloud is on in Profile, your habits, logs, goals, training plans, strength sessions, dinners, and pantry sync between your own devices through your private iCloud database (CloudKit), in encrypted fields. This data is held under your Apple Account and is not accessible to us. Anything that comes from Apple Health stays out of iCloud. Each device reads it from Apple Health itself.</li>
+                <li><strong>On this device only.</strong> Coach conversations and coach memory are stored only on the device where you created them and are not synced.</li>
                 <li><strong>Widgets and notifications.</strong> A small summary of your day is shared between the App, its widgets, and its Apple Watch app on your own devices so they can show your progress.</li>
                 <li><strong>Shared social data.</strong> If you use friend features, the limited data listed in Section 6 is stored in Apple's CloudKit public database so the friends you connect with can see it.</li>
             </ul>
             <p>We do not own or operate any server that receives or stores your App data.</p>
 
             <h2>4. Apple Intelligence and the coach</h2>
-            <p>The coach, natural language logging, meal estimates, and pantry scanning use Apple's Foundation Models framework and Apple's on-device text recognition. Most requests are processed on your device by Apple's on-device model. On iOS 27, the enhanced coach can also use Apple Private Cloud Compute. Apple states that data sent to Private Cloud Compute is used only to fulfil the request and is not stored or made accessible to Apple. We do not receive this data, and no third-party AI provider is used.</p>
-            <p>Coach features require a device that supports Apple Intelligence. Meal photo estimates and fridge or cupboard scans require iOS 27.</p>
+            <p>The coach, natural language logging, meal estimates, and pantry scanning use Apple's Foundation Models framework and Apple's on-device text recognition. Most requests are processed on your device by Apple's on-device model. On iOS 27, the Enhanced Coach can also use Apple Private Cloud Compute. Apple states that data sent to Private Cloud Compute is used only to fulfil the request and is not stored or made accessible to Apple. We do not receive this data. No third-party AI is used unless you connect one yourself.</p>
+            <p><strong>Connected AI models (optional).</strong> In Coach, Models, you can connect a model from Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini), OpenRouter, Mistral, Groq, any OpenAI-compatible service, or a model you run yourself. Nothing is sent until you accept what it will receive. For each model you choose what it may see (habits, workouts, sleep, heart and readiness, weight, food, cycle, coach memory, friends), at Off, Summary, or Full. Apple Health data stays Off unless you turn it on. Meal and fridge photos are sent only if you turn that on for that model. Your API key stays in this device's Keychain. Requests go straight from your device to the provider you chose, under its privacy policy. We never receive them.</p>
+            <p>The full coach chat needs Apple Intelligence or an AI model you connect. Without either, the coach runs a simpler version. Meal photo estimates and fridge or cupboard scans need iOS 27, or an AI model you connect.</p>
 
             <h2>5. Apple Health (HealthKit)</h2>
             <ul>
-                <li>The App reads Apple Health data only for the types you authorise, and only to track your habits and inform the coach.</li>
+                <li>The App reads Apple Health data only for the types you authorise, and only to track your habits and inform the coach and, only if you turn them on, to share totals with friends (Section 6), or to send to an AI model you connect, at the level you choose for it (Section 4).</li>
                 <li>The App writes to Apple Health only if you turn on meal write-back in Profile, Health Integration. It is off by default. When on, the App writes dietary protein and dietary energy from meals you log, and nothing else.</li>
                 <li>Health data is never used for advertising, marketing, or data mining, and is never sold or disclosed to advertising platforms, data brokers, or information resellers.</li>
-                <li>Health data is never included in social features.</li>
+                <li>Apple Health numbers are shared with friends only if you say yes for that habit (asked once, changeable in Friends, Sharing, Apple Health). Friends then see only rounded totals, percent of goal, and streak length, end-to-end encrypted, never day-by-day values.</li>
                 <li>You can revoke access at any time in the Health app or in iOS Settings.</li>
             </ul>
 
             <h2>6. Friends and competitions</h2>
             <p>Social features are optional and require iCloud. When you use them, the following is stored in Apple's CloudKit public database:</p>
             <ul>
-                <li>Your display name (if you set one) and your share code.</li>
-                <li>Goals and competitions you choose to share: their names, progress values, streak counts, and completion status.</li>
+                <li>Your display name and profile photo (if you set them), your share code, and your devices' public encryption keys.</li>
+                <li>For goals and competitions you choose to share, the progress, streaks, and completion status are end-to-end encrypted, so only the friends you share with can read them.</li>
+                <li>Competition invites, friend requests, cheers, and badge news (if you turn it on) carry your display name and the habit's name so they can be delivered.</li>
             </ul>
-            <p>You choose what to share, one goal at a time, and you can stop sharing at any time. Your list of friends is stored in your private iCloud database. Raw logs, coach conversations, photos, and Apple Health data are never shared.</p>
+            <p>You choose what to share, one goal at a time, and you can stop sharing at any time. Your friend list is kept on your device. Raw logs, coach conversations, and meal photos are never shared. Apple Health numbers are shared only as described in Section 5.</p>
 
             <h2>7. Photos and the share extension</h2>
-            <p>Photos you capture for meal, receipt, or fridge scanning are processed on your device as described in Section 4. Photos or text you send to Trabit from the iOS share sheet are saved in your own App data for you to review. We do not receive them.</p>
+            <p>Photos you capture for meal, receipt, or fridge scanning are processed on your device, unless you turn on sending meal and fridge photos to an AI model you connected (Section 4). Photos are re-encoded first, so no location or other metadata goes with them. Photos or text you send to Trabit from the iOS share sheet are saved in your own App data for you to review. We do not receive them.</p>
 
             <h2>8. How we use information</h2>
             <p>Information is used only to provide the App's features to you: tracking habits, showing progress, generating coach suggestions, and enabling the social features you turn on. We do not use your information for advertising, profiling for third parties, or tracking across apps and websites.</p>
 
             <h2>9. Third parties</h2>
-            <p>The App relies on services provided by Apple Inc. (iCloud and CloudKit, HealthKit, Apple Intelligence, Private Cloud Compute, and WeatherKit), which are governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. The App contains no third-party analytics, advertising, crash reporting, or tracking SDKs. We do not sell or rent personal information.</p>
+            <p>The App relies on services provided by Apple Inc. (iCloud and CloudKit, HealthKit, Apple Intelligence, Private Cloud Compute, and WeatherKit), which are governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. If you connect an AI model, your requests go to the provider you chose, as described in Section 4. The App contains no third-party analytics, advertising, crash reporting, or tracking SDKs. We do not sell or rent personal information.</p>
             <p><strong>Weather.</strong> Weather awareness is off by default. If you turn it on, the App sends a rough location to Apple's WeatherKit service to get the forecast. The location is kept in memory on your device for a few hours and is never stored or sent to us. You can turn weather awareness off in Profile, Coach, or revoke location access in iOS Settings.</p>
-            <p><strong>Calendar.</strong> Calendar awareness is off by default. If you turn it on, the busy hours per day are read and used on your device only.</p>
+            <p><strong>Calendar.</strong> Calendar awareness is off by default. If you turn it on, the busy hours per day are read on your device. Only hour totals are used, and they leave the device only for the Enhanced Coach (Private Cloud Compute) or a model you connect and allow.</p>
             <p><strong>Food barcodes.</strong> When you scan a food barcode, the App looks the product up in <a href="https://world.openfoodfacts.org">Open Food Facts</a>, an open, non-profit food database. Only the barcode number is sent. No identifiers, health data, or other information about you are included. Open Food Facts may, like any website, see your IP address when the request is made.</p>
-            <p>The App includes an optional donation link. If you choose to donate, the payment is handled by PayPal under its own privacy policy. We receive only what PayPal shares with recipients of a payment.</p>
+            <p>The App offers optional tips through Apple's In-App Purchase. Apple handles the payment. We receive no payment details.</p>
 
             <h2>10. The Website</h2>
             <p>The Website is hosted on GitHub Pages. It uses <a href="https://www.goatcounter.com">GoatCounter</a> to count page views. GoatCounter does not use cookies and does not collect personal data. The Website sets no cookies. If you choose a light or dark theme, that preference is stored in your browser only. As with any website, the hosting provider may process technical data such as IP addresses to deliver the pages securely.</p>
 
             <h2>11. Retention and deletion</h2>
-            <p>Your data stays on your device and in your iCloud until you delete it. You can delete habits and logs in the App. Deleting the App removes its data from that device. To delete the synced copy, go to iOS Settings, your name, iCloud, and remove Trabit's data. To remove shared social data, stop sharing the relevant goals in the App. You can export your data as a CSV file from Profile.</p>
+            <p>Your data stays on your device and in your iCloud until you delete it. You can delete habits and logs one at a time in the App. You can delete everything in Profile, Your Data, Delete All My Data. It removes Trabit's data from this device and from your iCloud, including your Friends profile. Delete Friends Profile removes only what Friends published. Data in Apple Health stays there. You can export your data as CSV or JSON from Profile.</p>
 
             <h2>12. Your rights</h2>
             <p>Depending on where you live, including the European Economic Area, the United Kingdom, and California, you may have rights to access, correct, delete, or port your personal data, and to object to or restrict its processing. Because your data is held on your device and in your own iCloud, you can exercise most of these rights directly in the App or in your Apple Account settings. For anything else, email <a href="mailto:support@trabit.app">support@trabit.app</a>. You also have the right to lodge a complaint with your local data protection authority.</p>

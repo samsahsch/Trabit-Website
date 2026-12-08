@@ -460,7 +460,7 @@
         },
         nogym: {
             week: 'runner',
-            text: "Gym closed this week? Switch on home workouts and Saturday's strength becomes the home version. Same muscles, no equipment.",
+            text: "Gym closed this week? Turn on Travel or home mode and Saturday's strength becomes a home workout. Same muscles, no equipment.",
             apply: function (w) {
                 w[5] = [S('sa', '🏠', 'Home strength', 'hard', true)];
             }
